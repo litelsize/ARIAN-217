@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "storeUrl": "https://arian.gamestores.app",
+  "news": [
+    {
+      "id": "welcome",
+      "date": "2026-12-18",
+      "tag": "НОВОСТИ",
+      "title": "ARIAN RUST",
+      "body": "Добро пожаловать на ARIAN RUST! Здесь будут публиковаться новости проекта.",
+      "detailsUrl": "https://arian.gamestores.app",
+      "changelogUrl": ""
+    }
+  ]
+}
